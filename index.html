@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- primary meta tags -->
+  <title>Legami – Osteria di famiglia a Marcianise | Ristorante di cucina tradizionale</title>
+  <meta name="title" content="Legami – Osteria di famiglia a Marcianise | Ristorante di cucina tradizionale">
+  <meta name="description" content="Legami è l'osteria di famiglia a Marcianise dove i sapori veri di casa incontrano un'accoglienza calda e sincera. Prenota il tuo tavolo e vivi un'esperienza autentica.">
+
+  <!-- favicon -->
+  <link rel="shortcut icon" href="./favicon.svg" type="image/svg+xml">
+
+  <!-- google font link -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&family=Forum&display=swap" rel="stylesheet">
+
+  <!-- custom css link -->
+  <link rel="stylesheet" href="./assets/css/style.css">
+
+  <!-- preload images -->
+  <link rel="preload" as="image" href="./assets/images/hero-slider-1.jpg">
+  <link rel="preload" as="image" href="./assets/images/hero-slider-2.jpg">
+  <link rel="preload" as="image" href="./assets/images/hero-slider-3.jpg">
+
+</head>
+
+<body id="top">
+
+  <!-- #PRELOADER -->
+  <div class="preload" data-preaload>
+    <div class="circle"></div>
+    <p class="text">Legami</p>
+  </div>
+
+  <!-- #TOP BAR -->
+  <div class="topbar">
+    <div class="container">
+
+      <address class="topbar-item">
+        <div class="icon">
+          <ion-icon name="location-outline" aria-hidden="true"></ion-icon>
+        </div>
+        <span class="span">
+          Via Francesco Marchesiello, 7 – 81025 Marcianise (CE)
+        </span>
+      </address>
+
+      <div class="separator"></div>
+
+      <div class="topbar-item item-2">
+        <div class="icon">
+          <ion-icon name="time-outline" aria-hidden="true"></ion-icon>
+        </div>
+        <span class="span" data-i18n="topbar.hours">Mar–Dom: 12:00–15:00 / 19:00–23:00</span>
+      </div>
+
+      <a href="tel:+393773029155" class="topbar-item link">
+        <div class="icon">
+          <ion-icon name="call-outline" aria-hidden="true"></ion-icon>
+        </div>
+        <span class="span">+39 377 3029155</span>
+      </a>
+
+      <div class="separator"></div>
+      
+
+      <!-- LANG SWITCHER – topbar (desktop) -->
+      <div class="topbar-lang-switcher lang-switcher" data-lang-switcher>
+        <button class="lang-toggle" aria-haspopup="listbox" aria-expanded="false" aria-label="Seleziona lingua">
+          <span class="lang-flag">🇮🇹</span>
+          <span class="lang-label">IT</span>
+          <ion-icon name="chevron-down-outline" class="lang-arrow" aria-hidden="true"></ion-icon>
+        </button>
+        <ul class="lang-dropdown" role="listbox" aria-label="Seleziona lingua">
+          <li>
+            <button class="lang-option is-active" data-lang="it" role="option" aria-selected="true">
+              🇮🇹 Italiano
+            </button>
+          </li>
+          <li>
+            <button class="lang-option" data-lang="en" role="option" aria-selected="false">
+              🇬🇧 English
+            </button>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- #HEADER -->
+  <header class="header" data-header>
+    <div class="container">
+
+      <a href="#" class="logo">
+        <img src="./assets/images/logo.svg" width="160" height="50" alt="Legami – Osteria di famiglia">
+      </a>
+
+      <nav class="navbar" data-navbar>
+
+        <button class="close-btn" aria-label="chiudi menu" data-nav-toggler>
+          <ion-icon name="close-outline" aria-hidden="true"></ion-icon>
+        </button>
+
+        <a href="#" class="logo">
+          <img src="./assets/images/logo.svg" width="160" height="50" alt="Legami – Osteria di famiglia">
+        </a>
+
+        <ul class="navbar-list">
+
+          <li class="navbar-item">
+            <a href="#home" class="navbar-link hover-underline active">
+              <div class="separator"></div>
+              <span class="span" data-i18n="nav.home">Home</span>
+            </a>
+          </li>
+
+          <li class="navbar-item">
+            <a href="#cucina" class="navbar-link hover-underline">
+              <div class="separator"></div>
+              <span class="span" data-i18n="nav.kitchen">La cucina</span>
+            </a>
+          </li>
+
+          <li class="navbar-item">
+            <a href="#about" class="navbar-link hover-underline">
+              <div class="separator"></div>
+              <span class="span" data-i18n="nav.history">Storia</span>
+            </a>
+          </li>
+
+          <li class="navbar-item">
+            <a href="#esperienza" class="navbar-link hover-underline">
+              <div class="separator"></div>
+              <span class="span" data-i18n="nav.experience">Esperienza</span>
+            </a>
+          </li>
+
+          <li class="navbar-item">
+            <a href="#eventi" class="navbar-link hover-underline">
+              <div class="separator"></div>
+              <span class="span" data-i18n="nav.events">Eventi</span>
+            </a>
+          </li>
+
+        </ul>
+
+        <!-- LANG SWITCHER – mobile navbar -->
+        <div class="navbar-lang-switcher lang-switcher" data-lang-switcher>
+          <button class="lang-toggle" aria-haspopup="listbox" aria-expanded="false" aria-label="Seleziona lingua">
+            <span class="lang-flag">🇮🇹</span>
+            <span class="lang-label">IT</span>
+            <ion-icon name="chevron-down-outline" class="lang-arrow" aria-hidden="true"></ion-icon>
+          </button>
+          <ul class="lang-dropdown" role="listbox" aria-label="Seleziona lingua">
+            <li>
+              <button class="lang-option is-active" data-lang="it" role="option" aria-selected="true">
+                🇮🇹 Italiano
+              </button>
+            </li>
+            <li>
+              <button class="lang-option" data-lang="en" role="option" aria-selected="false">
+                🇬🇧 English
+              </button>
+            </li>
+          </ul>
+        </div>
+
+        <div class="text-center">
+          <p class="headline-1 navbar-title" data-i18n="nav.visit">Vieni a trovarci</p>
+
+          <address class="body-4">
+            Via Francesco Marchesiello, 7 –<br>
+            81025 Marcianise (CE)
+          </address>
+
+          <p class="body-4 navbar-text" data-i18n="nav.sidebar.hours">Mar–Sab: 19:00–23:30 / Dom: 12:00–15:30</p>
+
+          <a href="mailto:info@osteria-legami.it" class="body-4 sidebar-link">info@osteria-legami.it</a>
+
+          <div class="separator"></div>
+
+          <p class="contact-label" data-i18n="nav.book">Prenota per telefono</p>
+
+          <a href="tel:+393773029155" class="body-1 contact-number hover-underline">
+            +39 377 3029155
+          </a>
+        </div>
+
+      </nav>
+
+      <button class="nav-open-btn" aria-label="apri menu" data-nav-toggler>
+        <span class="line line-1"></span>
+        <span class="line line-2"></span>
+        <span class="line line-3"></span>
+      </button>
+
+      <div class="overlay" data-nav-toggler data-overlay></div>
+
+    </div>
+  </header>
+
+  <main>
+    <article>
+
+      <!-- #HERO -->
+      <section class="hero text-center" aria-label="home" id="home">
+
+        <ul class="hero-slider" data-hero-slider>
+
+          <!-- Slide 1 -->
+          <li class="slider-item active" data-hero-slider-item>
+            <div class="slider-bg">
+              <img src="./assets/images/hero-slider-1.jpg" width="1880" height="950" alt="" class="img-cover">
+            </div>
+            <p class="label-2 section-subtitle slider-reveal" data-i18n="hero.s1.sub">Osteria di famiglia a Marcianise</p>
+            <h1 class="display-1 hero-title slider-reveal" data-i18n-html="hero.s1.title">
+              Il gusto di casa,<br>nella tua osteria di famiglia
+            </h1>
+            <p class="body-2 hero-text slider-reveal" data-i18n="hero.s1.text">
+              Legami è l'osteria che nasce dai gesti semplici della nostra terra: pane caldo, mani che ricordano, sapori veri da condividere attorno allo stesso tavolo.
+            </p>
+            <a href="https://www.localismart.it/osterialegami/prenota" class="btn btn-primary slider-reveal">
+              <span class="text text-1" data-i18n="hero.s1.btn">Prenota il tuo tavolo</span>
+              <span class="text text-2" aria-hidden="true" data-i18n="hero.s1.btn">Prenota il tuo tavolo</span>
+            </a>
+          </li>
+
+          <!-- Slide 2 -->
+          <li class="slider-item" data-hero-slider-item>
+            <div class="slider-bg">
+              <img src="./assets/images/hero-slider-2.jpg" width="1880" height="950" alt="" class="img-cover">
+            </div>
+            <p class="label-2 section-subtitle slider-reveal" data-i18n="hero.s2.sub">Cucina autentica campana</p>
+            <h1 class="display-1 hero-title slider-reveal" data-i18n-html="hero.s2.title">
+              I sapori della stagione,<br>ogni giorno in tavola
+            </h1>
+            <p class="body-2 hero-text slider-reveal" data-i18n="hero.s2.text">
+              Ingredienti freschi e locali, ricette tramandate di generazione in generazione: ogni piatto è un viaggio nella tradizione campana.
+            </p>
+            <a href="https://www.localismart.it/osterialegami/prenota" class="btn btn-primary slider-reveal">
+              <span class="text text-1" data-i18n="hero.s2.btn">Prenota il tuo tavolo</span>
+              <span class="text text-2" aria-hidden="true" data-i18n="hero.s2.btn">Prenota il tuo tavolo</span>
+            </a>
+          </li>
+
+          <!-- Slide 3 -->
+          <li class="slider-item" data-hero-slider-item>
+            <div class="slider-bg">
+              <img src="./assets/images/hero-slider-3.jpg" width="1880" height="950" alt="" class="img-cover">
+            </div>
+            <p class="label-2 section-subtitle slider-reveal" data-i18n="hero.s3.sub">Un luogo che profuma di casa</p>
+            <h1 class="display-1 hero-title slider-reveal" data-i18n-html="hero.s3.title">
+              Ogni piatto racconta<br>una storia di famiglia
+            </h1>
+            <p class="body-2 hero-text slider-reveal" data-i18n="hero.s3.text">
+              Un'accoglienza calda, un ambiente raccolto, la tavola apparecchiata come a casa. Questo è Legami.
+            </p>
+            <a href="https://www.localismart.it/osterialegami/prenota" class="btn btn-primary slider-reveal">
+              <span class="text text-1" data-i18n="hero.s3.btn">Prenota il tuo tavolo</span>
+              <span class="text text-2" aria-hidden="true" data-i18n="hero.s3.btn">Prenota il tuo tavolo</span>
+            </a>
+          </li>
+
+        </ul>
+
+        <button class="slider-btn prev" aria-label="slide precedente" data-prev-btn>
+          <ion-icon name="chevron-back"></ion-icon>
+        </button>
+
+        <button class="slider-btn next" aria-label="slide successiva" data-next-btn>
+          <ion-icon name="chevron-forward"></ion-icon>
+        </button>
+
+        <a href="https://www.localismart.it/osterialegami/prenota" class="hero-btn has-after">
+          <img src="./assets/images/hero-icon.png" width="48" height="48" alt="icona prenotazione">
+          <span class="label-2 text-center span" data-i18n="hero.booknow">Prenota ora</span>
+        </a>
+
+      </section>
+
+      <!-- #SERVICE -->
+      <section class="section service bg-black-10 text-center" aria-label="service">
+        <div class="container" id="cucina">
+
+          <p class="section-subtitle label-2" data-i18n="service.sub">La nostra cucina</p>
+
+          <h2 class="headline-1 section-title" data-i18n="service.title">Cosa troverai in tavola</h2>
+
+          <p class="section-text" data-i18n="service.text">
+            Antipasti, primi, secondi e dolci fatti in casa: una selezione autentica che cambia con le stagioni e i sapori del territorio campano.
+          </p>
+
+          <ul class="grid-list">
+
+            <li>
+              <div class="service-card">
+                <a href="#" class="has-before hover:shine">
+                  <figure class="card-banner img-holder" style="--width: 285; --height: 336;">
+                    <img src="./assets/images/service-1.jpg" width="285" height="336" loading="lazy" alt="Antipasti" class="img-cover">
+                  </figure>
+                </a>
+                <div class="card-content">
+                  <h3 class="title-4 card-title">
+                    <a data-i18n="service.c1">Antipasti</a>
+                  </h3>
+                  <a href="https://www.localismart.it/osterialegami/consulta/menu/230/men-osteria-legami" class="btn-text hover-underline label-2" data-i18n="service.discover">Scopri</a>
+                </div>
+              </div>
+            </li>
+
+            <li>
+              <div class="service-card">
+                <a href="#" class="has-before hover:shine">
+                  <figure class="card-banner img-holder" style="--width: 285; --height: 336;">
+                    <img src="./assets/images/service-2.jpg" width="285" height="336" loading="lazy" alt="Primi piatti" class="img-cover">
+                  </figure>
+                </a>
+                <div class="card-content">
+                  <h3 class="title-4 card-title">
+                    <a data-i18n="service.c2">Primi piatti</a>
+                  </h3>
+                  <a href="https://www.localismart.it/osterialegami/consulta/menu/230/men-osteria-legami" class="btn-text hover-underline label-2" data-i18n="service.discover">Scopri</a>
+                </div>
+              </div>
+            </li>
+
+            <li>
+              <div class="service-card">
+                <a href="#" class="has-before hover:shine">
+                  <figure class="card-banner img-holder" style="--width: 285; --height: 336;">
+                    <img src="./assets/images/service-3.jpg" width="285" height="336" loading="lazy" alt="Dolci fatti in casa" class="img-cover">
+                  </figure>
+                </a>
+                <div class="card-content">
+                  <h3 class="title-4 card-title">
+                    <a data-i18n="service.c3">Dolci fatti in casa</a>
+                  </h3>
+                  <a href="https://www.localismart.it/osterialegami/consulta/menu/230/men-osteria-legami" class="btn-text hover-underline label-2" data-i18n="service.discover">Scopri</a>
+                </div>
+              </div>
+            </li>
+
+          </ul>
+
+          <img src="./assets/images/shape-1.png" width="246" height="412" loading="lazy" alt="shape" class="shape shape-1 move-anim">
+          <img src="./assets/images/shape-2.png" width="343" height="345" loading="lazy" alt="shape" class="shape shape-2 move-anim">
+
+        </div>
+      </section>
+
+      <!-- #ABOUT -->
+      <section class="section about text-center" aria-labelledby="about-label" id="about">
+        <div class="container">
+
+          <div class="about-content">
+
+            <p class="label-2 section-subtitle" id="about-label" data-i18n="about.sub">La nostra storia</p>
+
+            <h2 class="headline-1 section-title" data-i18n="about.title">Una storia di legami veri</h2>
+
+            <p class="section-text" data-i18n="about.text">
+              Osteria Legami nasce da una terra che ricorda: gesti semplici, pane caldo, mani che hanno imparato prima di parlare. Qui ogni piatto è un racconto di famiglia, un invito a sedersi e sentirsi subito a casa.
+            </p>
+
+            <div class="contact-label" data-i18n="about.book">Prenota per telefono</div>
+
+            <a href="tel:+393773029155" class="body-1 contact-number hover-underline">+39 377 3029155</a>
+
+          </div>
+
+          <figure class="about-banner">
+
+            <img src="./assets/images/about-banner.jpg" width="570" height="570" loading="lazy" alt="about banner"
+              class="w-100" data-parallax-item data-parallax-speed="1">
+
+            <div class="abs-img abs-img-1 has-before" data-parallax-item data-parallax-speed="1.75">
+              <img src="./assets/images/about-abs-image.jpg" width="285" height="285" loading="lazy" alt="about">
+            </div>
+
+            <img src="./assets/images/badge-2.png" width="133" height="134" loading="lazy" alt="" class="abs-img abs-img-2" data-parallax-item data-parallax-speed="1.5">
+
+            <img src="./assets/images/shape-3.png" width="178" height="178" loading="lazy" alt="shape"
+              class="shape abs-img abs-img-3" data-parallax-item data-parallax-speed="2">
+          </figure>
+
+        </div>
+      </section>
+
+      <!-- #FEATURES -->
+      <section class="section features text-center" aria-label="features">
+        <div class="container" id="esperienza">
+
+          <p class="section-subtitle label-2" data-i18n="features.sub">Perché sceglierci</p>
+
+          <h2 class="headline-1 section-title" data-i18n="features.title">I nostri valori</h2>
+
+          <ul class="grid-list">
+
+            <li class="feature-item">
+              <div class="feature-card">
+                <div class="card-icon">
+                  <img src="./assets/images/features-icon-1.png" width="100" height="80" loading="lazy" alt="icona">
+                </div>
+                <h3 class="title-2 card-title" data-i18n="features.c1.title">Ingredienti del territorio</h3>
+                <p class="label-1 card-text" data-i18n="features.c1.text">Materie prime locali e stagionali, selezionate con cura per garantire sapori autentici e genuini.</p>
+              </div>
+            </li>
+
+            <li class="feature-item">
+              <div class="feature-card">
+                <div class="card-icon">
+                  <img src="./assets/images/features-icon-2.png" width="100" height="80" loading="lazy" alt="icona">
+                </div>
+                <h3 class="title-2 card-title" data-i18n="features.c2.title">Ricette di famiglia</h3>
+                <p class="label-1 card-text" data-i18n="features.c2.text">Piatti che nascono dalla tradizione campana e dalle memorie di casa, tramandate nel tempo con amore.</p>
+              </div>
+            </li>
+
+            <li class="feature-item">
+              <div class="feature-card">
+                <div class="card-icon">
+                  <img src="./assets/images/features-icon-3.png" width="100" height="80" loading="lazy" alt="icona">
+                </div>
+                <h3 class="title-2 card-title" data-i18n="features.c3.title">Cura in ogni dettaglio</h3>
+                <p class="label-1 card-text" data-i18n="features.c3.text">Impiattamenti curati ma senza perdere la semplicità e il calore dell'osteria di famiglia.</p>
+              </div>
+            </li>
+
+            <li class="feature-item">
+              <div class="feature-card">
+                <div class="card-icon">
+                  <img src="./assets/images/features-icon-4.png" width="100" height="80" loading="lazy" alt="icona">
+                </div>
+                <h3 class="title-2 card-title" data-i18n="features.c4.title">Menu dinamico</h3>
+                <p class="label-1 card-text" data-i18n="features.c4.text">Il menu cambia con le stagioni e la disponibilità del mercato: ogni visita è una nuova scoperta.</p>
+              </div>
+            </li>
+
+          </ul>
+
+        </div>
+      </section>
+
+      <!-- #EVENT -->
+      <section class="section event bg-black-10" aria-label="event">
+        <div class="container" id="eventi">
+
+          <p class="section-subtitle label-2 text-center" data-i18n="event.sub">Le nostre serate</p>
+
+          <h2 class="section-title headline-1 text-center" data-i18n="event.title">Prossimi eventi</h2>
+
+          <ul class="grid-list">
+
+            <li>
+              <div class="event-card has-before hover:shine">
+                <div class="card-banner img-holder" style="--width: 350; --height: 450;">
+                  <img src="./assets/images/event-1.jpg" width="350" height="450" loading="lazy" alt="Cena degustazione" class="img-cover">
+                  <time class="publish-date label-2" datetime="2026-05-10">10/05/2026</time>
+                </div>
+                <div class="card-content">
+                  <p class="card-subtitle label-2 text-center" data-i18n="event.c1.sub">Cena degustazione</p>
+                  <h3 class="card-title title-2 text-center" data-i18n="event.c1.title">
+                    Una serata tra sapori campani: menu degustazione con abbinamenti vino.
+                  </h3>
+                </div>
+              </div>
+            </li>
+
+            <li>
+              <div class="event-card has-before hover:shine">
+                <div class="card-banner img-holder" style="--width: 350; --height: 450;">
+                  <img src="./assets/images/event-2.jpg" width="350" height="450" loading="lazy" alt="Pranzo della domenica" class="img-cover">
+                  <time class="publish-date label-2" datetime="2026-05-17">17/05/2026</time>
+                </div>
+                <div class="card-content">
+                  <p class="card-subtitle label-2 text-center" data-i18n="event.c2.sub">Pranzo della domenica</p>
+                  <h3 class="card-title title-2 text-center" data-i18n="event.c2.title">
+                    La domenica a Legami: il pranzo in famiglia come una volta, ogni settimana.
+                  </h3>
+                </div>
+              </div>
+            </li>
+
+            <li>
+              <div class="event-card has-before hover:shine">
+                <div class="card-banner img-holder" style="--width: 350; --height: 450;">
+                  <img src="./assets/images/event-3.jpg" width="350" height="450" loading="lazy" alt="Evento privato" class="img-cover">
+                  <time class="publish-date label-2" datetime="2026-05-24">24/05/2026</time>
+                </div>
+                <div class="card-content">
+                  <p class="card-subtitle label-2 text-center" data-i18n="event.c3.sub">Evento privato</p>
+                  <h3 class="card-title title-2 text-center" data-i18n="event.c3.title">
+                    Celebra la tua ricorrenza in un ambiente raccolto e curato, riservato solo per voi.
+                  </h3>
+                </div>
+              </div>
+            </li>
+
+          </ul>
+
+          <a href="https://www.localismart.it/osterialegami/prenota" class="btn btn-primary">
+            <span class="text text-1" data-i18n="cta.book">Prenota il tuo tavolo</span>
+            <span class="text text-2" aria-hidden="true" data-i18n="cta.book">Prenota il tuo tavolo</span>
+          </a>
+
+        </div>
+      </section>
+
+    </article>
+  </main>
+
+  <!-- #FOOTER -->
+  <footer class="footer section has-bg-image text-center"
+    style="background-image: url('./assets/images/footer-bg.jpg')">
+    <div class="container">
+
+      <div class="footer-top grid-list">
+
+        <div class="footer-brand has-before has-after">
+
+          <a href="#" class="logo">
+            <img src="./assets/images/logo.svg" width="160" height="50" loading="lazy" alt="Legami – Osteria di famiglia">
+          </a>
+
+          <address class="body-4">
+            Via Francesco Marchesiello, 7 – 81025 Marcianise (CE)
+          </address>
+
+          <a href="mailto:info@osteria-legami.it" class="body-4 contact-link">info@osteria-legami.it</a>
+
+          <a href="tel:+390823000000" class="body-4 contact-link" data-i18n="footer.book">Prenota: +39 0823 000000</a>
+
+          <p class="body-4" data-i18n="footer.hours">
+            Mar–Dom: 12:00–15:00 / 19:00–23:00
+          </p>
+
+          <div class="wrapper">
+            <div class="separator"></div>
+            <div class="separator"></div>
+            <div class="separator"></div>
+          </div>
+
+          <p class="title-1" data-i18n="footer.stay">Resta in contatto</p>
+
+          <p class="label-1">
+            <span data-i18n="footer.sub.text">Iscriviti per ricevere </span><span class="span" data-i18n="footer.sub.span">novità ed eventi in anteprima.</span>
+          </p>
+
+          <form action="" class="input-wrapper">
+            <div class="icon-wrapper">
+              <ion-icon name="mail-outline" aria-hidden="true"></ion-icon>
+              <input type="email" name="email_address" data-i18n-placeholder="footer.email" placeholder="La tua email" autocomplete="off" class="input-field">
+            </div>
+            <button type="submit" class="btn btn-secondary">
+              <span class="text text-1" data-i18n="footer.subscribe">Iscriviti</span>
+              <span class="text text-2" aria-hidden="true" data-i18n="footer.subscribe">Iscriviti</span>
+            </button>
+          </form>
+
+        </div>
+
+        <ul class="footer-list">
+          <li><a href="#home"       class="label-2 footer-link hover-underline" data-i18n="footer.nav.home">Home</a></li>
+          <li><a href="#cucina"     class="label-2 footer-link hover-underline" data-i18n="footer.nav.kitchen">La cucina</a></li>
+          <li><a href="#about"      class="label-2 footer-link hover-underline" data-i18n="footer.nav.history">Storia</a></li>
+          <li><a href="#esperienza" class="label-2 footer-link hover-underline" data-i18n="footer.nav.experience">Esperienza</a></li>
+          <li><a href="#eventi"     class="label-2 footer-link hover-underline" data-i18n="footer.nav.events">Eventi</a></li>
+        </ul>
+
+        <ul class="footer-list">
+          <li><a href="https://www.facebook.com/profile.php?id=61587472892220" class="label-2 footer-link hover-underline">Facebook</a></li>
+          <li><a href="https://www.instagram.com/osterialegami/" class="label-2 footer-link hover-underline">Instagram</a></li>
+          <li><a href="https://maps.app.goo.gl/MYiH13S1xXFRSStt7" class="label-2 footer-link hover-underline">Google Maps</a></li>
+          <li><a href="#" class="label-2 footer-link hover-underline" data-i18n="footer.privacy">Privacy</a></li>
+        </ul>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p class="copyright" data-i18n="footer.copyright">
+          &copy; 2026 Legami – Osteria di famiglia. Tutti i diritti riservati.
+        </p>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- #BACK TO TOP -->
+  <a href="#top" class="back-top-btn active" aria-label="torna su" data-back-top-btn>
+    <ion-icon name="chevron-up" aria-hidden="true"></ion-icon>
+  </a>
+
+  <!-- ionicons -->
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+
+  <!-- custom js link -->
+  <script src="./assets/js/script.js"></script>
+
+</body>
+
+</html>
